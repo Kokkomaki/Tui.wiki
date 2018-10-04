@@ -14,5 +14,5 @@ cm=Camera
 
 and so on.
 
-![Screenshot](http://fav.me/dcok2nz)
+![Screenshot](https://imgur.com/a/IeB94Yk)
 
