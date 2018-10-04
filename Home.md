@@ -10,4 +10,5 @@ You can configure shortcuts in the 'Alias.txt' file. e.g and so on.
 
 ![Screenshot](http://fav.me/dcok2nz)
 ![Screenshot](https://imgur.com/a/IeB94Yk)
+![3.](https://github.com/Kokkomaki/Tui/blob/master/T-UI%20Launcher.png)
 
